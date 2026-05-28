@@ -1,0 +1,6 @@
+{
+  "name": "File Converter",
+  "description": "Convert images (PNG, JPG, WEBP) to PDF or format to format, and render PDFs to high-quality images. Supports batch select and local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
